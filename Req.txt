@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+patchright
+camoufox
+requests
+python-multipart
